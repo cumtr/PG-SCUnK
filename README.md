@@ -10,7 +10,9 @@ We thus propose simple metrics to describe a pan-genome graph based on the propo
 
 The pipeline relies on [KMC](https://github.com/refresh-bio/KMC) to identify single-copy *k*-mers shared by all the assemblies (i.e., universal) composing a pan-genome graph.
 
-below is a schematic representation of the `PG-SCUnK` workflow. Please read the [associated publication](https://link.springer.com/article/10.1186/s12859-025-06355-2) for details.
+below is a schematic representation of the `PG-SCUnK` workflow.
+You can look at a presentation of the tool [here](https://www.youtube.com/watch?v=-gq_YQ0uHL8). 
+Please read the [associated publication](https://link.springer.com/article/10.1186/s12859-025-06355-2) for details.
 
 ![](images/PG-SCUnK_workflow.png)
 
